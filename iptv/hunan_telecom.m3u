@@ -1,0 +1,57 @@
+#EXTM3U name="湖南电信IPTV个人专属源" x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+
+# ==================== 4K 超高清 ====================
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K" group-title="4K超高清",CCTV-4K 超高清
+rtp://239.76.252.54:9000
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" group-title="4K超高清",湖南卫视 4K
+rtp://239.76.253.100:9000
+#EXTINF:-1 tvg-id="湖南IPTV4K" tvg-name="湖南IPTV 4K" group-title="4K超高清",湖南IPTV 4K体验台
+udp://239.76.252.35:9000
+
+# ==================== 湖南本地频道 ====================
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="湖南本地",湖南卫视 高清
+rtp://239.76.253.101:9000
+#EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" group-title="湖南本地",湖南经视 高清
+rtp://239.76.253.102:9000
+#EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" group-title="湖南本地",湖南都市 高清
+rtp://239.76.253.103:9000
+#EXTINF:-1 tvg-id="湖南电视剧" tvg-name="湖南电视剧" group-title="湖南本地",湖南电视剧 高清
+rtp://239.76.253.104:9000
+#EXTINF:-1 tvg-id="湖南爱晚" tvg-name="湖南爱晚" group-title="湖南本地",湖南爱晚 高清
+rtp://239.76.253.105:9000
+#EXTINF:-1 tvg-id="湖南娱乐" tvg-name="湖南娱乐" group-title="湖南本地",湖南娱乐 高清
+rtp://239.76.253.106:9000
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" group-title="湖南本地",金鹰卡通 高清
+rtp://239.76.253.107:9000
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" group-title="湖南本地",金鹰纪实 高清
+rtp://239.76.253.108:9000
+
+# ==================== 英文原版 / 国际 ====================
+#EXTINF:-1 tvg-id="CGTNDOC" tvg-name="CGTN Documentary" group-title="英文原版",CGTN 纪录片台(全天英文)
+rtp://239.76.253.171:9000
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="英文原版",CGTN 英语新闻台
+rtp://239.76.253.170:9000
+
+# ==================== 央视核心频道 ====================
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 HD" group-title="央视频道",CCTV-1 综合高清
+rtp://239.76.253.151:9000
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 HD" group-title="央视频道",CCTV-2 财经高清
+rtp://239.76.253.152:9000
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3 HD" group-title="央视频道",CCTV-3 综艺高清
+rtp://239.76.253.153:9000
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4 HD" group-title="央视频道",CCTV-4 中文国际
+rtp://239.76.253.154:9000
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5 HD" group-title="央视频道",CCTV-5 体育高清
+rtp://239.76.253.155:9000
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+ HD" group-title="央视频道",CCTV-5+ 赛事高清
+rtp://239.76.253.161:9000
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 HD" group-title="央视频道",CCTV-6 电影高清
+rtp://239.76.253.156:9000
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7 HD" group-title="央视频道",CCTV-7 国防军事
+rtp://239.76.253.157:9000
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8 HD" group-title="央视频道",CCTV-8 电视剧高清
+rtp://239.76.253.158:9000
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9 HD" group-title="央视频道",CCTV-9 纪录高清
+rtp://239.76.253.159:9000
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13 HD" group-title="央视频道",CCTV-13 新闻高清
+rtp://239.76.253.163:9000
