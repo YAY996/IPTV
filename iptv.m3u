@@ -1,188 +1,81 @@
-#EXTM3U name="湖南电信IPTV(单播RTSP源)" x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+#EXTM3U name="精选高速IPTV(公网直连版)" x-tvg-url="http://epg.51zmt.top:8000/e.xml"
 
-# ==================== 央视频道 ====================
-#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" group-title="央视频道",CCTV1
-rtsp://61.150.162.201/PLTV/88888891/224/3221225568/10000100000000060000000000100798_0.smil
+# ==================== 英文原版 / 国际频道 (大陆秒开直连) ====================
+#EXTINF:-1 tvg-id="CGTNDOC" tvg-name="CGTN Documentary" tvg-logo="https://live.fanmingming.com/tv/CGTNDocumentary.png" group-title="英文原版频道",CGTN 纪录片台(全天英文原声)
+https://livecdn.cctv.com/live/cctvjlp_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2" group-title="央视频道",CCTV2
-rtsp://61.150.162.201/PLTV/88888891/224/3221225516/10000100000000060000000000101112_0.smil
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="英文原版频道",CGTN 英语新闻台
+https://livecdn.cctv.com/live/cctv16_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" group-title="央视频道",CCTV3
-rtsp://61.150.162.201/PLTV/88888891/224/3221225521/10000100000000060000000000101108_0.smil
+#EXTINF:-1 tvg-id="NHKWorld" tvg-name="NHK World Japan" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/NHKWorldJapan.png" group-title="英文原版频道",NHK World-Japan (日本英文国际台 1080P)
+https://b-nhkworld-live.akamaized.net/hls/live/2012484/nhkworld/index.m3u8
 
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" group-title="央视频道",CCTV4
-rtsp://61.150.162.201/PLTV/88888891/224/3221225660/10000100000000060000000000375758_0.smil
+#EXTINF:-1 tvg-id="DWEnglish" tvg-name="DW English" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/DWEnglish.png" group-title="英文原版频道",DW English (德国之声英文台 1080P)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" group-title="央视频道",CCTV5
-rtsp://61.150.162.201/PLTV/88888891/224/3221225520/10000100000000060000000000101109_0.smil
+#EXTINF:-1 tvg-id="France24En" tvg-name="France 24 English" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/France24English.png" group-title="英文原版频道",France 24 English (法国24英文台)
+https://f24hls-i.akamaihd.net/hls/live/221193/F24_EN_LO_HLS/master_2000.m3u8
 
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+" group-title="央视频道",CCTV5+
-rtsp://61.150.162.201/PLTV/88888891/224/3221225569/10000100000000060000000000100797_0.smil
-
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" group-title="央视频道",CCTV6
-rtsp://61.150.162.201/PLTV/88888891/224/3221225519/10000100000000060000000000101110_0.smil
-
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7" group-title="央视频道",CCTV7
-rtsp://61.150.162.201/PLTV/88888891/224/3221225515/10000100000000060000000000101113_0.smil
-
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8" group-title="央视频道",CCTV8
-rtsp://61.150.162.201/PLTV/88888891/224/3221225518/10000100000000060000000000101111_0.smil
-
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9" group-title="央视频道",CCTV9
-rtsp://61.150.162.201/PLTV/88888891/224/3221225514/10000100000000060000000000101114_0.smil
-
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10" group-title="央视频道",CCTV10
-rtsp://61.150.162.201/PLTV/88888891/224/3221225513/10000100000000060000000000101115_0.smil
-
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" group-title="央视频道",CCTV12
-rtsp://61.150.162.201/PLTV/88888891/224/3221225512/10000100000000060000000000101116_0.smil
-
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14" group-title="央视频道",CCTV14
-rtsp://61.150.162.201/PLTV/88888891/224/3221225511/10000100000000060000000000101117_0.smil
-
-#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="央视频道",CGTN
-rtsp://61.150.162.201/PLTV/88888891/224/3221225611/10000100000000060000000000097986_0.smil
-
-#EXTINF:-1 tvg-id="CGTNDOC" tvg-name="CGTN Documentary" group-title="央视频道",CGTN纪录
-rtsp://61.150.162.201/PLTV/88888891/224/3221225619/10000100000000060000000000097957_0.smil
+#EXTINF:-1 tvg-id="NASATV" tvg-name="NASA TV Public" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/NASATVPublicChannel.png" group-title="英文原版频道",NASA TV 4K/1080P (美国航天局官方公共台)
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
 
 
-# ==================== 卫视频道 ====================
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视频道",北京卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225566/10000100000000060000000000100813_0.smil
+# ==================== 央视核心高清 (公网官方CDN) ====================
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合高清
+https://livecdn.cctv.com/live/cctv1_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视频道",东方卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225562/10000100000000060000000000100834_0.smil
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2" tvg-logo="https://live.fanmingming.com/tv/CCTV2.png" group-title="央视频道",CCTV-2 财经高清
+https://livecdn.cctv.com/live/cctv2_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225542/10000100000000060000000000100926_0.smil
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" tvg-logo="https://live.fanmingming.com/tv/CCTV3.png" group-title="央视频道",CCTV-3 综艺高清
+https://livecdn.cctv.com/live/cctv3_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="卫视频道",广东卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225734/10000100000000060000000000618293_0.smil
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" tvg-logo="https://live.fanmingming.com/tv/CCTV4.png" group-title="央视频道",CCTV-4 中文国际
+https://livecdn.cctv.com/live/cctv4_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225559/10000100000000060000000000100851_0.smil
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" tvg-logo="https://live.fanmingming.com/tv/CCTV5.png" group-title="央视频道",CCTV-5 体育高清
+https://livecdn.cctv.com/live/cctv5_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225625/10000100000000060000000000261587_0.smil
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+" tvg-logo="https://live.fanmingming.com/tv/CCTV5plus.png" group-title="央视频道",CCTV-5+ 赛事高清
+https://livecdn.cctv.com/live/cctv5plus_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225693/10000100000000060000000000486590_0.smil
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://live.fanmingming.com/tv/CCTV6.png" group-title="央视频道",CCTV-6 电影高清
+https://livecdn.cctv.com/live/cctv6_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视(备用)" group-title="卫视频道",湖南卫视(备用)
-rtsp://61.150.162.201/PLTV/88888891/224/3221225564/10000100000000060000000000100815_0.smil
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7" tvg-logo="https://live.fanmingming.com/tv/CCTV7.png" group-title="央视频道",CCTV-7 国防军事
+https://livecdn.cctv.com/live/cctv7_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" group-title="卫视频道",湖南卫视4K
-rtsp://61.150.162.201/PLTV/88888891/224/3221225674/10000100000000060000000000427855_0.smil
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="央视频道",CCTV-8 电视剧高清
+https://livecdn.cctv.com/live/cctv8_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225561/10000100000000060000000000100835_0.smil
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9" tvg-logo="https://live.fanmingming.com/tv/CCTV9.png" group-title="央视频道",CCTV-9 纪录高清
+https://livecdn.cctv.com/live/cctv9_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225533/10000100000000060000000000101088_0.smil
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10" tvg-logo="https://live.fanmingming.com/tv/CCTV10.png" group-title="央视频道",CCTV-10 科教高清
+https://livecdn.cctv.com/live/cctv10_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225532/10000100000000060000000000101089_0.smil
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" tvg-logo="https://live.fanmingming.com/tv/CCTV13.png" group-title="央视频道",CCTV-13 新闻高清
+https://livecdn.cctv.com/live/cctv13_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="卫视频道",山东卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225560/10000100000000060000000000100836_0.smil
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://live.fanmingming.com/tv/CCTV14.png" group-title="央视频道",CCTV-14 少儿高清
+https://livecdn.cctv.com/live/cctv14_2k/index.m3u8
 
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="卫视频道",山西卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225530/10000100000000060000000000101091_0.smil
-
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225565/10000100000000060000000000100814_0.smil
-
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="卫视频道",天津卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225522/10000100000000060000000000101107_0.smil
-
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225517/10000100000000060000000000101097_0.smil
-
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225527/10000100000000060000000000101096_0.smil
-
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225567/10000100000000060000000000100799_0.smil
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" group-title="央视频道",CCTV-16 奥林匹克
+https://livecdn.cctv.com/live/cctv16_2k/index.m3u8
 
 
-# ==================== 地方频道 ====================
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="地方频道",东南卫视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225733/10000100000000060000000000618294_0.smil
+# ==================== 卫视精选 (公网HLS源) ====================
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视频道",湖南卫视高清
+http://hw-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 
-#EXTINF:-1 tvg-id="湖南娱乐" tvg-name="湖南娱乐" group-title="地方频道",湖南娱乐
-rtsp://61.150.162.201/PLTV/88888891/224/3221225699/10000100000000060000000000486596_0.smil
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="卫视频道",浙江卫视高清
+http://hw-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 
-#EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" group-title="地方频道",湖南都市
-rtsp://61.150.162.201/PLTV/88888891/224/3221225695/10000100000000060000000000486592_0.smil
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="卫视频道",江苏卫视高清
+http://live.jstv.com/live/jsws.m3u8
 
-#EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" group-title="地方频道",湖南经视
-rtsp://61.150.162.201/PLTV/88888891/224/3221225563/10000100000000060000000000100816_0.smil
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" group-title="卫视频道",北京卫视高清
+http://item.btime.com/live/bjws.m3u8
 
-#EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视(备用)" group-title="地方频道",湖南经视(备用)
-rtsp://61.150.162.201/PLTV/88888891/224/3221225694/10000100000000060000000000486591_0.smil
-
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" group-title="地方频道",金鹰卡通
-rtsp://61.150.162.201/PLTV/88888891/224/3221225698/10000100000000060000000000486595_0.smil
-
-#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" group-title="地方频道",金鹰纪实
-rtsp://61.150.162.201/PLTV/88888891/224/3221225700/10000100000000060000000000486597_0.smil
-
-#EXTINF:-1 tvg-id="湖南电视剧" tvg-name="湖南电视剧" group-title="地方频道",湖南电视剧
-rtsp://61.150.162.201/PLTV/88888891/224/3221225696/10000100000000060000000000486593_0.smil
-
-#EXTINF:-1 tvg-id="湖南爱晚" tvg-name="湖南爱晚" group-title="地方频道",湖南爱晚
-rtsp://61.150.162.201/PLTV/88888891/224/3221225704/10000100000000060000000000486598_0.smil
-
-#EXTINF:-1 tvg-id="湖南电影" tvg-name="湖南电影" group-title="地方频道",湖南电影
-rtsp://61.150.162.201/PLTV/88888891/224/3221225697/10000100000000060000000000486594_0.smil
-
-#EXTINF:-1 tvg-id="湖南国际" tvg-name="湖南国际" group-title="地方频道",湖南国际
-rtsp://61.150.162.201/PLTV/88888891/224/3221225705/10000100000000060000000000486599_0.smil
-
-
-# ==================== 其它频道 ====================
-#EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" group-title="其它频道",财富天下
-rtsp://61.150.162.201/PLTV/88888891/224/3221225547/10000100000000060000000000100918_0.smil
-
-#EXTINF:-1 tvg-id="嘉丽购" tvg-name="嘉丽购" group-title="其它频道",嘉丽购
-rtsp://61.150.162.201/PLTV/88888891/224/3221225506/10000100000000060000000000101122_0.smil
-
-#EXTINF:-1 tvg-id="检修" tvg-name="检修" group-title="其它频道",检修
-rtsp://61.150.162.201/PLTV/88888891/224/3221225714/10000100000000060000000000514357_0.smil
-
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" group-title="其它频道",快乐垂钓
-rtsp://61.150.162.201/PLTV/88888891/224/3221225708/10000100000000060000000000486602_0.smil
-
-#EXTINF:-1 tvg-id="快乐购" tvg-name="快乐购" group-title="其它频道",快乐购
-rtsp://61.150.162.201/PLTV/88888891/224/3221225706/10000100000000060000000000486600_0.smil
-
-#EXTINF:-1 tvg-id="浏阳" tvg-name="浏阳" group-title="其它频道",浏阳
-rtsp://61.150.162.201/PLTV/88888891/224/3221225735/10000100000000060000000000618311_0.smil
-
-#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="其它频道",四海钓鱼
-rtsp://61.150.162.201/PLTV/88888891/224/3221225578/10000100000000060000000000100752_0.smil
-
-#EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" group-title="其它频道",天元围棋
-rtsp://61.150.162.201/PLTV/88888891/224/3221225529/10000100000000060000000000101094_0.smil
-
-#EXTINF:-1 tvg-id="先锋乒羽" tvg-name="先锋乒羽" group-title="其它频道",先锋乒羽
-rtsp://61.150.162.201/PLTV/88888891/224/3221225528/10000100000000060000000000101095_0.smil
-
-#EXTINF:-1 tvg-id="炫动卡通" tvg-name="炫动卡通" group-title="其它频道",炫动卡通
-rtsp://61.150.162.201/PLTV/88888891/224/3221225701/10000100000000060000000000488352_0.smil
-
-#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" group-title="其它频道",优漫卡通
-rtsp://61.150.162.201/PLTV/88888891/224/3221225572/10000100000000060000000000100786_0.smil
-
-#EXTINF:-1 tvg-id="优优宝贝" tvg-name="优优宝贝" group-title="其它频道",优优宝贝
-rtsp://61.150.162.201/PLTV/88888891/224/3221225526/10000100000000060000000000101098_0.smil
-
-#EXTINF:-1 tvg-id="长沙新闻" tvg-name="长沙新闻" group-title="其它频道",长沙新闻
-rtsp://61.150.162.201/PLTV/88888891/224/3221225692/10000100000000060000000000460718_0.smil
-
-#EXTINF:-1 tvg-id="长沙政法" tvg-name="长沙政法" group-title="其它频道",长沙政法
-rtsp://61.150.162.201/PLTV/88888891/224/3221225685/10000100000000060000000000451508_0.smil
-
-#EXTINF:-1 tvg-id="中国气象" tvg-name="中国气象" group-title="其它频道",中国气象
-rtsp://61.150.162.201/PLTV/88888891/224/3221225622/10000100000000060000000000240675_0.smil
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.com/tv/广东卫视.png" group-title="卫视频道",广东卫视高清
+https://gdtv-api.gdtv.cn/tvChannel/front/streamUrl/1080p.m3u8
