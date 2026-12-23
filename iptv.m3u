@@ -1,81 +1,67 @@
-#EXTM3U name="精选高速IPTV(公网直连版)" x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+#EXTM3U name="湖南电信IPTV原生4K全套(CM301专用版)" x-tvg-url="http://epg.51zmt.top:8000/e.xml"
 
-# ==================== 英文原版 / 国际频道 (大陆秒开直连) ====================
-#EXTINF:-1 tvg-id="CGTNDOC" tvg-name="CGTN Documentary" tvg-logo="https://live.fanmingming.com/tv/CGTNDocumentary.png" group-title="英文原版频道",CGTN 纪录片台(全天英文原声)
-https://livecdn.cctv.com/live/cctvjlp_2k/index.m3u8
+# ==================== 4K 超高清专区 ====================
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K" tvg-logo="https://live.fanmingming.com/tv/CCTV4K.png" group-title="4K超高清",CCTV-4K 超高清
+rtp://239.76.252.54:9000
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="4K超高清",湖南卫视 4K
+rtp://239.76.253.100:9000
+#EXTINF:-1 tvg-id="湖南IPTV4K" tvg-name="湖南IPTV 4K" group-title="4K超高清",湖南IPTV 4K体验台
+udp://239.76.252.35:9000
 
-#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="英文原版频道",CGTN 英语新闻台
-https://livecdn.cctv.com/live/cctv16_2k/index.m3u8
+# ==================== 湖南本地全套频道 ====================
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="湖南本地",湖南卫视 高清
+rtp://239.76.253.101:9000
+#EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-logo="https://live.fanmingming.com/tv/湖南经视.png" group-title="湖南本地",湖南经视 高清
+rtp://239.76.253.102:9000
+#EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" tvg-logo="https://live.fanmingming.com/tv/湖南都市.png" group-title="湖南本地",湖南都市 高清
+rtp://239.76.253.103:9000
+#EXTINF:-1 tvg-id="湖南电视剧" tvg-name="湖南电视剧" group-title="湖南本地",湖南电视剧 高清
+rtp://239.76.253.104:9000
+#EXTINF:-1 tvg-id="湖南爱晚" tvg-name="湖南爱晚" group-title="湖南本地",湖南爱晚 高清
+rtp://239.76.253.105:9000
+#EXTINF:-1 tvg-id="湖南娱乐" tvg-name="湖南娱乐" group-title="湖南本地",湖南娱乐 高清
+rtp://239.76.253.106:9000
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/金鹰卡通.png" group-title="湖南本地",金鹰卡通 高清
+rtp://239.76.253.107:9000
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://live.fanmingming.com/tv/金鹰纪实.png" group-title="湖南本地",金鹰纪实 高清
+rtp://239.76.253.108:9000
+#EXTINF:-1 tvg-id="湖南国际" tvg-name="湖南国际" group-title="湖南本地",湖南国际
+rtp://239.76.253.109:9000
 
-#EXTINF:-1 tvg-id="NHKWorld" tvg-name="NHK World Japan" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/NHKWorldJapan.png" group-title="英文原版频道",NHK World-Japan (日本英文国际台 1080P)
-https://b-nhkworld-live.akamaized.net/hls/live/2012484/nhkworld/index.m3u8
+# ==================== 英文原版 / 国际频道 ====================
+#EXTINF:-1 tvg-id="CGTNDOC" tvg-name="CGTN Documentary" tvg-logo="https://live.fanmingming.com/tv/CGTNDocumentary.png" group-title="英文原版",CGTN 纪录片台(全天英文原声)
+rtp://239.76.253.171:9000
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="英文原版",CGTN 英语新闻台
+rtp://239.76.253.170:9000
 
-#EXTINF:-1 tvg-id="DWEnglish" tvg-name="DW English" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/DWEnglish.png" group-title="英文原版频道",DW English (德国之声英文台 1080P)
-https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
-
-#EXTINF:-1 tvg-id="France24En" tvg-name="France 24 English" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/France24English.png" group-title="英文原版频道",France 24 English (法国24英文台)
-https://f24hls-i.akamaihd.net/hls/live/221193/F24_EN_LO_HLS/master_2000.m3u8
-
-#EXTINF:-1 tvg-id="NASATV" tvg-name="NASA TV Public" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/NASATVPublicChannel.png" group-title="英文原版频道",NASA TV 4K/1080P (美国航天局官方公共台)
-https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
-
-
-# ==================== 央视核心高清 (公网官方CDN) ====================
+# ==================== 央视核心高清 ====================
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合高清
-https://livecdn.cctv.com/live/cctv1_2k/index.m3u8
-
+rtp://239.76.253.151:9000
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2" tvg-logo="https://live.fanmingming.com/tv/CCTV2.png" group-title="央视频道",CCTV-2 财经高清
-https://livecdn.cctv.com/live/cctv2_2k/index.m3u8
-
+rtp://239.76.253.152:9000
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" tvg-logo="https://live.fanmingming.com/tv/CCTV3.png" group-title="央视频道",CCTV-3 综艺高清
-https://livecdn.cctv.com/live/cctv3_2k/index.m3u8
-
+rtp://239.76.253.153:9000
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" tvg-logo="https://live.fanmingming.com/tv/CCTV4.png" group-title="央视频道",CCTV-4 中文国际
-https://livecdn.cctv.com/live/cctv4_2k/index.m3u8
-
+rtp://239.76.253.154:9000
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" tvg-logo="https://live.fanmingming.com/tv/CCTV5.png" group-title="央视频道",CCTV-5 体育高清
-https://livecdn.cctv.com/live/cctv5_2k/index.m3u8
-
+rtp://239.76.253.155:9000
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+" tvg-logo="https://live.fanmingming.com/tv/CCTV5plus.png" group-title="央视频道",CCTV-5+ 赛事高清
-https://livecdn.cctv.com/live/cctv5plus_2k/index.m3u8
-
+rtp://239.76.253.161:9000
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://live.fanmingming.com/tv/CCTV6.png" group-title="央视频道",CCTV-6 电影高清
-https://livecdn.cctv.com/live/cctv6_2k/index.m3u8
-
+rtp://239.76.253.156:9000
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7" tvg-logo="https://live.fanmingming.com/tv/CCTV7.png" group-title="央视频道",CCTV-7 国防军事
-https://livecdn.cctv.com/live/cctv7_2k/index.m3u8
-
+rtp://239.76.253.157:9000
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="央视频道",CCTV-8 电视剧高清
-https://livecdn.cctv.com/live/cctv8_2k/index.m3u8
-
+rtp://239.76.253.158:9000
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9" tvg-logo="https://live.fanmingming.com/tv/CCTV9.png" group-title="央视频道",CCTV-9 纪录高清
-https://livecdn.cctv.com/live/cctv9_2k/index.m3u8
-
+rtp://239.76.253.159:9000
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10" tvg-logo="https://live.fanmingming.com/tv/CCTV10.png" group-title="央视频道",CCTV-10 科教高清
-https://livecdn.cctv.com/live/cctv10_2k/index.m3u8
-
+rtp://239.76.253.160:9000
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://live.fanmingming.com/tv/CCTV12.png" group-title="央视频道",CCTV-12 社会与法
+rtp://239.76.253.162:9000
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" tvg-logo="https://live.fanmingming.com/tv/CCTV13.png" group-title="央视频道",CCTV-13 新闻高清
-https://livecdn.cctv.com/live/cctv13_2k/index.m3u8
-
+rtp://239.76.253.163:9000
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://live.fanmingming.com/tv/CCTV14.png" group-title="央视频道",CCTV-14 少儿高清
-https://livecdn.cctv.com/live/cctv14_2k/index.m3u8
-
+rtp://239.76.253.164:9000
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" group-title="央视频道",CCTV-16 奥林匹克
-https://livecdn.cctv.com/live/cctv16_2k/index.m3u8
-
-
-# ==================== 卫视精选 (公网HLS源) ====================
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视频道",湖南卫视高清
-http://hw-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="卫视频道",浙江卫视高清
-http://hw-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="卫视频道",江苏卫视高清
-http://live.jstv.com/live/jsws.m3u8
-
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" group-title="卫视频道",北京卫视高清
-http://item.btime.com/live/bjws.m3u8
-
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.com/tv/广东卫视.png" group-title="卫视频道",广东卫视高清
-https://gdtv-api.gdtv.cn/tvChannel/front/streamUrl/1080p.m3u8
+rtp://239.76.253.166:9000
